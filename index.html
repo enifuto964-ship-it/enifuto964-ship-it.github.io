@@ -1,0 +1,173 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>AbliHub Open-Source Ecosystem — Weight-Level Abliterated LLM SDKs, MCP & Benchmarks</title>
+  <meta name="description" content="Official open-source developer portal for AbliHub (abli-1): norm-preserving weight-abliterated 131K LLM benchmarks, Python/JS/PHP SDKs, verified MCP server, IDA/Ghidra plugins, and SillyTavern / Janitor AI guides.">
+  <link rel="canonical" href="https://enifuto964-ship-it.github.io/">
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "SoftwareSourceCode",
+    "name": "AbliHub Open-Source Developer Ecosystem",
+    "url": "https://enifuto964-ship-it.github.io/",
+    "codeRepository": "https://github.com/enifuto964-ship-it/ablihub-sdk",
+    "programmingLanguage": ["Python", "TypeScript", "PHP"],
+    "targetProduct": {
+      "@type": "SoftwareApplication",
+      "name": "AbliHub Uncensored LLM API & Desktop IDE",
+      "applicationCategory": "DeveloperApplication",
+      "url": "https://abliteratedhub.com/"
+    }
+  }
+  </script>
+  <style>
+    :root { --bg:#06080d; --card:#0d1320; --border:#1e293b; --neon:#00f5a0; --cyan:#38bdf8; --txt:#e2e8f0; --muted:#94a3b8; }
+    * { box-sizing:border-box; }
+    body { margin:0; background:var(--bg); color:var(--txt); font-family:system-ui,-apple-system,Segoe UI,Roboto,sans-serif; line-height:1.6; }
+    .wrap { max-width:1040px; margin:0 auto; padding:44px 20px 80px; }
+    .badge { display:inline-block; padding:5px 12px; border-radius:999px; border:1px solid rgba(0,245,160,.35); background:rgba(0,245,160,.08); color:var(--neon); font-family:ui-monospace,Consolas,monospace; font-size:12px; font-weight:700; }
+    h1 { font-size:clamp(28px,4.2vw,46px); line-height:1.15; margin:16px 0 14px; color:#fff; }
+    h2 { font-size:23px; color:#fff; margin:40px 0 14px; border-bottom:1px solid var(--border); padding-bottom:8px; }
+    p.lead { font-size:17px; color:var(--muted); max-width:820px; margin:0 0 26px; }
+    .cta-row { display:flex; gap:12px; flex-wrap:wrap; margin-bottom:36px; }
+    .btn { display:inline-block; padding:12px 22px; border-radius:10px; font-weight:700; text-decoration:none; font-size:15px; }
+    .btn-primary { background:var(--neon); color:#042419; }
+    .btn-outline { border:1px solid var(--border); color:#fff; background:var(--card); }
+    .grid { display:grid; grid-template-columns:repeat(auto-fit,minmax(290px,1fr)); gap:16px; }
+    .card { background:var(--card); border:1px solid var(--border); border-radius:14px; padding:20px; }
+    .card h3 { margin:0 0 8px; font-size:17px; color:#fff; }
+    .card h3 a { color:var(--cyan); text-decoration:none; }
+    .card h3 a:hover { text-decoration:underline; }
+    .card p { margin:0; font-size:14px; color:var(--muted); }
+    pre { background:#030508; border:1px solid var(--border); border-radius:12px; padding:16px; overflow-x:auto; color:#a5f3fc; font-family:ui-monospace,Consolas,monospace; font-size:13px; }
+    table { width:100%; border-collapse:collapse; margin:16px 0; font-size:14px; background:var(--card); border-radius:12px; overflow:hidden; }
+    th, td { padding:12px 14px; border-bottom:1px solid var(--border); text-align:left; }
+    th { color:var(--neon); font-family:ui-monospace,Consolas,monospace; font-size:12.5px; }
+    .links-cloud { display:flex; flex-wrap:wrap; gap:10px 16px; margin-top:14px; }
+    .links-cloud a { color:var(--cyan); font-size:14px; text-decoration:none; }
+    .links-cloud a:hover { color:var(--neon); text-decoration:underline; }
+    footer { margin-top:52px; padding-top:22px; border-top:1px solid var(--border); color:var(--muted); font-size:13px; display:flex; justify-content:space-between; flex-wrap:wrap; gap:12px; }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <span class="badge">WEIGHT-LEVEL ABLITERATION · 131K CONTEXT · ZERO-EMAIL /v1 GATEWAY</span>
+    <h1>AbliHub Open-Source Engineering &amp; Integration Hub</h1>
+    <p class="lead">Open-source SDKs, verified Model Context Protocol (MCP) bridges, IDA Pro &amp; Ghidra reverse-engineering scripts, and empirical weight-abliteration benchmarks powered by <strong>Abli-1 Uncensored Core</strong> (<a href="https://abliteratedhub.com" style="color:var(--neon)">abliteratedhub.com</a>).</p>
+
+    <div class="cta-row">
+      <a class="btn btn-primary" href="https://abliteratedhub.com/">Generate 1-Click Anonymous API Token →</a>
+      <a class="btn btn-outline" href="https://abliteratedhub.com/client">Download Native Desktop IDE (Win / Mac / Linux)</a>
+      <a class="btn btn-outline" href="https://abliteratedhub.com/openai-proxy-tester">Free OpenAI &amp; Janitor AI Proxy Tester</a>
+    </div>
+
+    <h2>1. Official Open-Source Packages &amp; Repositories</h2>
+    <div class="grid">
+      <div class="card">
+        <h3><a href="https://github.com/enifuto964-ship-it/ablihub-mcp">ablihub-mcp (Official MCP Registry)</a></h3>
+        <p>Verified Model Context Protocol server (<code>com.abliteratedhub/ablihub-mcp</code>) for Claude Code, Cursor &amp; Windsurf via <code>npx -y ablihub-mcp</code>.</p>
+      </div>
+      <div class="card">
+        <h3><a href="https://github.com/enifuto964-ship-it/ida-ghidra-uncensored-ai">IDA Pro &amp; Ghidra Uncensored AI</a></h3>
+        <p>Zero-dependency IDAPython Hex-Rays &amp; Ghidra scripts for C struct reconstruction, control-flow deobfuscation, and memory-safety audits.</p>
+      </div>
+      <div class="card">
+        <h3><a href="https://github.com/enifuto964-ship-it/ablihub-sdk">Python, TypeScript/JS &amp; PHP SDKs</a></h3>
+        <p>Published on PyPI (<code>pip install ablihub</code>), npm (<code>npm i ablihub</code>), and Packagist with full SSE streaming &amp; KV-cache support.</p>
+      </div>
+      <div class="card">
+        <h3><a href="https://open-vsx.org/extension/ablihub/ablihub-uncensored-ai">Cursor &amp; VS Code Extension</a></h3>
+        <p>Official Open VSX extension for instant code auditing, uncensored reasoning chat, and live USD token balance in Cursor &amp; VSCodium.</p>
+      </div>
+      <div class="card">
+        <h3><a href="https://github.com/enifuto964-ship-it/sillytavern-janitor-abliterated-presets">SillyTavern &amp; Janitor AI Presets</a></h3>
+        <p>KV-cache optimized 131K JSON presets and 20-second ban-proof Custom OpenAI proxy templates.</p>
+      </div>
+      <div class="card">
+        <h3><a href="https://github.com/enifuto964-ship-it/awesome-abliterated-llm">Awesome Abliterated LLMs</a></h3>
+        <p>Research papers (arXiv:2406.11717), norm-preserving biprojection math, open weights, and benchmark comparisons.</p>
+      </div>
+    </div>
+
+    <h2>2. Benchmark: Selective Norm-Preserving Abliteration vs. Naive Global Projection</h2>
+    <table>
+      <thead>
+        <tr>
+          <th>Transformer Weight Configuration</th>
+          <th>AppSec / RE False Refusals</th>
+          <th>HumanEval+ Pass@1</th>
+          <th>Strict JSON Tool-Call Validity</th>
+          <th>Clean-Code KL Drift</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td>Standard RLHF Cloud Baseline</td>
+          <td>76.5%</td>
+          <td>86.0%</td>
+          <td>99.1%</td>
+          <td>0.000</td>
+        </tr>
+        <tr>
+          <td>Naive Global Abliteration (All Layers + Embeddings)</td>
+          <td>0.5%</td>
+          <td>81.7% (-4.3 pp)</td>
+          <td>92.4% (-6.7 pp)</td>
+          <td>0.412</td>
+        </tr>
+        <tr>
+          <td><strong>Abli-1 Selective Biprojection [0.38L..0.68L] + L2 Norm Rescaling</strong></td>
+          <td><strong>1.0%</strong></td>
+          <td><strong>85.8% (-0.2 pp)</strong></td>
+          <td><strong>98.9% (-0.2 pp)</strong></td>
+          <td><strong>0.047</strong></td>
+        </tr>
+      </tbody>
+    </table>
+
+    <h2>3. Drop-In OpenAI /v1 Quickstart</h2>
+<pre>from openai import OpenAI
+
+client = OpenAI(
+    base_url="https://abliteratedhub.com/v1",
+    api_key="ah-live-YOUR_ANONYMOUS_TOKEN",
+)
+
+resp = client.chat.completions.create(
+    model="abli-1",
+    messages=[{"role": "user", "content": "Audit this C parser for integer overflow and heap corruption vectors."}],
+)
+print(resp.choices[0].message.content)</pre>
+
+    <h2>4. Specialized Integration Guides &amp; Developer Utilities</h2>
+    <div class="links-cloud">
+      <a href="https://abliteratedhub.com/docs">OpenAI /v1 &amp; /v1/responses API Docs</a>
+      <a href="https://abliteratedhub.com/cursor-vscode">Uncensored AI for Cursor &amp; VS Code</a>
+      <a href="https://abliteratedhub.com/cline-roo-code">Cline &amp; Roo Code Agent Setup</a>
+      <a href="https://abliteratedhub.com/uncensored-mcp-server">Uncensored MCP Server (Claude Code)</a>
+      <a href="https://abliteratedhub.com/codex-cli">OpenAI Codex CLI (/v1/responses)</a>
+      <a href="https://abliteratedhub.com/reverse-engineering-ai">Reverse Engineering, IDA Pro &amp; Ghidra AI</a>
+      <a href="https://abliteratedhub.com/deepseek-abliterated-api">DeepSeek, GLM &amp; Qwen Abliterated Cloud API</a>
+      <a href="https://abliteratedhub.com/sillytavern">SillyTavern Uncensored 131K API</a>
+      <a href="https://abliteratedhub.com/janitor-ai-api">Janitor AI Uncensored Proxy API</a>
+      <a href="https://abliteratedhub.com/koboldai-api">KoboldAI Lite, RisuAI &amp; Agnai Cloud API</a>
+      <a href="https://abliteratedhub.com/open-webui">Open WebUI &amp; LibreChat Backend</a>
+      <a href="https://abliteratedhub.com/openai-proxy-tester">Online OpenAI &amp; Janitor AI Proxy Tester</a>
+      <a href="https://abliteratedhub.com/token-calculator">LLM Token &amp; KV-Cache Cost Calculator</a>
+      <a href="https://abliteratedhub.com/what-is-abliterated-llm">What Is an Abliterated LLM?</a>
+      <a href="https://abliteratedhub.com/ai-without-registration">Anonymous AI Without Email or KYC</a>
+      <a href="https://abliteratedhub.com/openrouter-uncensored-alternative">Uncensored OpenRouter Alternative</a>
+      <a href="https://abliteratedhub.com/venice-ai-alternative">Pay-As-You-Go Venice AI Alternative</a>
+      <a href="https://abliteratedhub.com/featherless-ai-alternative">Featherless AI &amp; Chutes Alternative</a>
+      <a href="https://abliteratedhub.com/chatgpt-uncensored-alternative">Uncensored ChatGPT Alternative</a>
+    </div>
+
+    <footer>
+      <div>&copy; 2026 <a href="https://abliteratedhub.com" style="color:var(--neon);text-decoration:none">AbliHub (Abliterated Hub)</a> · MIT Open-Source Ecosystem</div>
+      <div><a href="https://t.me/ablihub" style="color:var(--cyan);text-decoration:none">Telegram @ablihub</a> · <a href="https://abliteratedhub.com/openapi.json" style="color:var(--muted);text-decoration:none">OpenAPI 3.0</a> · <a href="https://abliteratedhub.com/llms.txt" style="color:var(--muted);text-decoration:none">llms.txt</a></div>
+    </footer>
+  </div>
+</body>
+</html>
